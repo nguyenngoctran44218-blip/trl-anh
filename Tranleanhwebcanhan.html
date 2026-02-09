@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Trang cá nhân Trần Lê Anh</title>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background: linear-gradient(270deg,#00c6ff,#0072ff,#00ffcc);
+    background-size:600% 600%;
+    animation: bgmove 15s infinite alternate;
+    color:white;
+}
+
+@keyframes bgmove{
+    0%{background-position:0%}
+    100%{background-position:100%}
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px;
+}
+
+/* hiệu ứng xuất hiện */
+.fade-in{
+    animation: fade 2s ease;
+}
+@keyframes fade{
+    from{opacity:0; transform:translateY(30px)}
+    to{opacity:1; transform:translateY(0)}
+}
+
+/* card */
+.card{
+    background: rgba(0,0,0,0.5);
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:20px;
+    box-shadow:0 0 20px cyan;
+    transition:0.4s;
+}
+.card:hover{
+    transform: scale(1.03);
+    box-shadow:0 0 30px lime;
+}
+
+/* tiêu đề */
+h1,h2{
+    text-align:center;
+    margin-bottom:15px;
+    text-shadow:0 0 10px cyan;
+}
+
+/* danh sách */
+ul{
+    margin-left:20px;
+    line-height:1.8;
+}
+
+/* bảng */
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+    animation: tablemove 3s infinite alternate;
+}
+@keyframes tablemove{
+    from{transform:translateX(0)}
+    to{transform:translateX(5px)}
+}
+
+th,td{
+    border:1px solid white;
+    padding:10px;
+    text-align:center;
+}
+
+th{
+    background:#00ccff;
+    color:black;
+}
+
+td{
+    background:rgba(255,255,255,0.2);
+    transition:0.3s;
+}
+
+td:hover{
+    background:yellow;
+    color:black;
+    transform:scale(1.1);
+}
+
+/* button */
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:25px;
+    background:linear-gradient(45deg,#ff00cc,#3333ff);
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    box-shadow:0 0 15px pink;
+    transition:0.4s;
+}
+button:hover{
+    box-shadow:0 0 30px yellow;
+    transform:scale(1.1);
+}
+</style>
+</head>
+
+<body>
+<div class="container fade-in">
+
+<h1>🌟 Trang cá nhân Trần Lê Anh 🌟</h1>
+
+<div class="card">
+<h2>👤 Giới thiệu bản thân</h2>
+<p>Họ tên: <b>Trần Lê Anh</b></p>
+<p>Lớp: <b>12D5</b></p>
+<p>Trường: <b>THPT Nguyễn Khuyến</b></p>
+</div>
+
+<div class="card">
+<h2>❤️ Sở thích</h2>
+<ul>
+<li>Chơi thể thao</li>
+<li>Nghe nhạc</li>
+<li>Có thể chơi được nhiều môn thể thao khác nhau</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>🎯 Mục tiêu tương lai</h2>
+<p>Đỗ nguyện vọng 1 vào trường <b>Đại học UEH (Đại học Kinh tế TP.HCM)</b>.</p>
+</div>
+
+<div class="card">
+<h2>📅 Thời khóa biểu lớp 12D5 (Buổi sáng)</h2>
+<table>
+<tr>
+<th>Tiết</th>
+<th>Thứ 2</th>
+<th>Thứ 3</th>
+<th>Thứ 4</th>
+<th>Thứ 5</th>
+<th>Thứ 6</th>
+<th>Thứ 7</th>
+</tr>
+
+<tr>
+<td>1</td>
+<td>HĐTN-HN</td>
+<td>Tin học</td>
+<td>Ngữ văn</td>
+<td>Toán</td>
+<td>GD KT&PL</td>
+<td>Địa lý</td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>GD LSĐP</td>
+<td>Tin học</td>
+<td>Ngữ văn</td>
+<td>Toán</td>
+<td>GD KT&PL</td>
+<td>Địa lý</td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>Lịch sử</td>
+<td>Ngoại ngữ</td>
+<td>Giáo dục thể chất</td>
+<td>Ngoại ngữ</td>
+<td>Lịch sử</td>
+<td>Ngữ văn</td>
+</tr>
+
+<tr>
+<td>4</td>
+<td>Hóa học</td>
+<td>Toán HT</td>
+<td>Toán</td>
+<td>Ngoại ngữ</td>
+<td>Văn HT</td>
+<td>Giáo dục thể chất</td>
+</tr>
+
+<tr>
+<td>5</td>
+<td>Hóa học</td>
+<td>Toán HT</td>
+<td>Toán</td>
+<td>Ngữ văn</td>
+<td>Văn HT</td>
+<td>HĐTN-HN</td>
+</tr>
+</table>
+</div>
+
+<center>
+<button onclick="alert('Chào mừng đến với website của Trần Lê Anh!')">
+Nhấn chào 👋
+</button>
+</center>
+
+</div>
+</body>
+</html>
